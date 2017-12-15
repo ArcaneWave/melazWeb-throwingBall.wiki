@@ -1,3 +1,3 @@
 # Meladze experiments
 
-[F.A.Q](faq)
+[F.A.Q.](F.A.Q.)
