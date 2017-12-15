@@ -15,7 +15,7 @@ The authenticity of host 'alexanei.beget.tech (87.236.19.244)' can't be establis
 ECDSA key fingerprint is SHA256:2ue90N5S0lSxT1ceaY+E2/hvZRkaP3ozTfI0yaabZq0.
 Are you sure you want to continue connecting (yes/no)?
 ```
-, type `yes` to show, that you're trust the server. After prompting password type:
+type `yes` to show, that you're trust the server. After prompting password type:
 ```
 J{3B1O*4
 ```
